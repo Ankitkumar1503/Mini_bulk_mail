@@ -1,0 +1,8 @@
+.env
+.env.local
+node_modules/
+.next/
+coverage/
+*.log
+samples/*.local.csv
+*.local.csv

@@ -1,0 +1,23 @@
+{
+  "name": "Intro + Two Follow-ups",
+  "steps": [
+    {
+      "order": 1,
+      "subject": "Quick question for {{firstName}} at {{company}}",
+      "body": "Hi {{firstName}},\n\nI noticed your work as {{title}} at {{company}} and wanted to reach out about streamlining your outbound workflow.\n\nWould you be open to a quick 15-minute chat this week?",
+      "delayMinutes": 0
+    },
+    {
+      "order": 2,
+      "subject": "Re: Quick question for {{firstName}} at {{company}}",
+      "body": "Hi {{firstName}},\n\nJust bubbling this up in case my earlier note was buried. Happy to share pricing or a quick demo if {{company}} is exploring this right now.",
+      "delayMinutes": 1440
+    },
+    {
+      "order": 3,
+      "subject": "Re: Quick question for {{firstName}} at {{company}}",
+      "body": "Hi {{firstName}},\n\nLast follow-up from me—let me know if you'd like me to send more info or close the loop.",
+      "delayMinutes": 2880
+    }
+  ]
+}
