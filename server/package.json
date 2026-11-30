@@ -9,7 +9,8 @@
     "dev": "nodemon src/api.js",
     "worker": "node src/worker.js",
     "worker:dev": "nodemon src/worker.js",
-    "test": "node --test"
+    "test": "node --test",
+    "start:render": "node src/worker.js & exec node src/api.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
